@@ -1,19 +1,182 @@
 <!doctype html>
 <html lang="de">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070a0f">
-  <title>NXHVOID — UNTAMED</title>
-  <style>
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 35%,#12253a,#080b10 65%);color:#edf2f8;font:16px/1.7 'Segoe UI',sans-serif;text-align:center;padding:24px}main{max-width:680px}p{color:#a7b2c2}small{color:#79c5ff;letter-spacing:.18em;text-transform:uppercase}h1{font:400 clamp(42px,9vw,76px)/1.1 Georgia,serif;letter-spacing:.08em;margin:20px 0}span{color:#9bd6ff}
-  </style>
-</head>
-<body>
-  <main>
-    <small>NXHVOID · UNTAMED</small>
-    <h1>Die Wildnis<br><span>wartet.</span></h1>
-    <p>Die offizielle Website wird gerade eingerichtet. Die vollständige Seite folgt in Kürze.</p>
-  </main>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070a0f" />
+    <meta name="description" content="NXHVOID ist ein unabhängiges Game-Studio. Entdecke UNTAMED, ein Dark-Fantasy-RPG in Entwicklung." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="NXHVOID — UNTAMED" />
+    <meta property="og:description" content="Eine Welt jenseits der bekannten Pfade. UNTAMED, das erste Spiel von NXHVOID, ist in Entwicklung." />
+    <title>NXHVOID — UNTAMED</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="config.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+    <header class="site-header" id="home">
+      <div class="header-inner">
+        <a class="studio-wordmark" href="#home" aria-label="NXHVOID Startseite">
+          <span class="wordmark-mark" aria-hidden="true"></span>
+          <span>NXHVOID</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Hauptnavigation">
+          <a href="#home">HOME</a>
+          <a href="#world">THE WORLD</a>
+          <a href="#gameplay">GAMEPLAY</a>
+          <a href="#news">NEWS</a>
+          <a href="#download">DOWNLOAD</a>
+          <a href="#about">ABOUT NXHVOID</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-stars" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> Das erste Spiel von NXHVOID</p>
+          <h1 class="game-wordmark" id="hero-title">UNTAMED</h1>
+          <p class="hero-copy">Eine Welt jenseits der bekannten Pfade.<br class="desktop-break" /> Erkunde. Überlebe. Finde deinen eigenen Weg.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#world">Explore Untamed <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#download">Download Launcher</a>
+          </div>
+          <p class="release-note"><span class="status-dot" aria-hidden="true"></span> In Entwicklung <span class="note-separator">·</span> Launcher noch nicht öffentlich verfügbar</p>
+        </div>
+        <a class="scroll-cue" href="#world" aria-label="Weiter zur Spielwelt"><span></span></a>
+        <p class="art-credit">Atmosphärische Konzeptillustration · kein Gameplay-Screenshot</p>
+      </section>
+
+      <section class="intro section-shell" aria-labelledby="intro-title">
+        <div class="intro-kicker reveal"><span>01</span> EIN ERSTER BLICK</div>
+        <div class="intro-copy reveal">
+          <h2 id="intro-title">Nicht jede Wildnis<br /><em>will gezähmt werden.</em></h2>
+          <p>UNTAMED ist ein Dark-Fantasy-RPG von NXHVOID. Die Welt und ihre Systeme entstehen Schritt für Schritt. Hier teilen wir, was bereits feststeht — und kennzeichnen, was noch in Arbeit ist.</p>
+        </div>
+        <div class="intro-mark" aria-hidden="true">✳</div>
+      </section>
+
+      <section class="world section-shell" id="world" aria-labelledby="world-title">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Die Welt</p>
+            <h2 id="world-title">Ein Land voller <em>Spuren.</em></h2>
+          </div>
+          <p class="section-aside">Orte und Motive aus dem aktuellen Art-Direction-Entwurf. Die Bildwelten hier sind Konzeptplatzhalter, keine bestätigten Spielszenen.</p>
+        </div>
+
+        <div class="world-grid">
+          <article class="world-card world-card-tall reveal">
+            <div class="world-visual forest" role="img" aria-label="Konzeptplatzhalter: neblige Waldlandschaft, kein Gameplay-Screenshot">
+              <span class="visual-label">Konzeptillustration</span>
+            </div>
+            <div class="world-card-copy"><span class="card-index">01 / THE WORLD</span><h3>Ancient Forests</h3><p>Alte Wälder, in denen jeder Pfad eine Geschichte zu bewahren scheint.</p></div>
+          </article>
+          <article class="world-card reveal">
+            <div class="world-visual ruins" role="img" aria-label="Konzeptplatzhalter: verwitterte Ruinen im Nebel, kein Gameplay-Screenshot">
+              <span class="visual-label">Konzeptillustration</span>
+            </div>
+            <div class="world-card-copy"><span class="card-index">02 / THE WORLD</span><h3>Forgotten Ruins</h3><p>Verwitterte Bauwerke erinnern an eine Zeit, die längst vergangen ist.</p></div>
+          </article>
+          <article class="world-card reveal">
+            <div class="world-visual sanctuary" role="img" aria-label="Konzeptplatzhalter: stiller, verborgen wirkender Zufluchtsort, kein Gameplay-Screenshot">
+              <span class="visual-label">Konzeptillustration</span>
+            </div>
+            <div class="world-card-copy"><span class="card-index">03 / THE WORLD</span><h3>Hidden Sanctuaries</h3><p>Ruhige Orte fernab der großen Wege — geheimnisvoll und unberührt.</p></div>
+          </article>
+          <article class="world-card world-card-tall reveal">
+            <div class="world-visual territories" role="img" aria-label="Konzeptplatzhalter: zerklüftete Landschaft mit blauem Dämmerlicht, kein Gameplay-Screenshot">
+              <span class="visual-label">Konzeptillustration</span>
+            </div>
+            <div class="world-card-copy"><span class="card-index">04 / THE WORLD</span><h3>Dangerous Territories</h3><p>Jenseits vertrauter Pfade wartet eine Wildnis, die Respekt verlangt.</p></div>
+          </article>
+        </div>
+        <p class="image-disclaimer">Alle Landschaftsbilder auf dieser Seite sind visuelle Konzeptplatzhalter und zeigen keine bestätigten Spielinhalte.</p>
+      </section>
+
+      <section class="gameplay" id="gameplay" aria-labelledby="gameplay-title">
+        <div class="section-shell gameplay-inner">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> Gameplay</p>
+              <h2 id="gameplay-title">Dein Weg. <em>Deine Entscheidungen.</em></h2>
+            </div>
+            <p class="section-aside">Diese Systeme sind Teil des aktuellen Entwicklungsplans. Details können sich im Laufe der Entwicklung ändern.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 25 12 8l5 9 4-6 7 14H4Z"/><path d="m9 25 5-7 4 5 4-6 6 8"/></svg></span><h3>Open-World Exploration</h3><p>Die Welt auf eigene Weise erkunden.</p></article>
+            <article class="feature-card reveal"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 4 26 9v8c0 6-4 9-10 12C10 26 6 23 6 17V9l10-5Z"/><path d="m12 16 3 3 6-7"/></svg></span><h3>Loot & Rarity</h3><p>Beute und Seltenheitsstufen entdecken.</p></article>
+            <article class="feature-card reveal"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m7 25 14-14 4 4L11 29H7v-4Z"/><path d="m18 10 4-4 4 4-4 4M6 7l4 4M4 13l4 4"/></svg></span><h3>Weapons & Equipment</h3><p>Waffen und Ausrüstung für deinen Stil.</p></article>
+            <article class="feature-card reveal"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M18 3 7 18h8l-1 11 11-16h-8l1-10Z"/></svg></span><h3>Magical Abilities</h3><p>Magische Fähigkeiten als Teil des Kampfsystems.</p></article>
+            <article class="feature-card reveal"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 28V12L16 4l11 8v16H5Z"/><path d="M12 28v-9h8v9M10 13h.1M22 13h.1"/></svg></span><h3>Dungeons & Ruins</h3><p>Verborgene Orte zum Erkunden.</p></article>
+            <article class="feature-card reveal"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 5v11l8 6M16 9a7 7 0 0 1 7 7"/></svg></span><h3>Day & Night Cycle</h3><p>Ein dynamischer Wechsel von Tag und Nacht.</p></article>
+            <article class="feature-card reveal"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m7 25 18-18M8 8l16 16M5 13l8-8M19 27l8-8"/><path d="M5 5l5 5M22 22l5 5"/></svg></span><h3>Combat System</h3><p>Kämpfe als zentrales Spielelement.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="news section-shell" id="news" aria-labelledby="news-title">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Aktuelles</p>
+            <h2 id="news-title">News & <em>Updates.</em></h2>
+          </div>
+          <p class="section-aside">Veröffentlichte Neuigkeiten erscheinen hier. Es wurden noch keine Updates angekündigt.</p>
+        </div>
+        <div class="news-panel reveal" id="release-list" aria-live="polite">
+          <span class="news-symbol" aria-hidden="true">✳</span>
+          <div><p class="news-status">Noch keine Einträge</p><p class="news-description">Sobald es offizielle Neuigkeiten oder Release Notes gibt, findest du sie an dieser Stelle.</p></div>
+          <span class="news-version">—</span>
+        </div>
+        <noscript><p class="noscript-note">Die Release-Liste benötigt JavaScript. Alle übrigen Inhalte der Website bleiben verfügbar.</p></noscript>
+      </section>
+
+      <section class="download" id="download" aria-labelledby="download-title">
+        <div class="download-glow" aria-hidden="true"></div>
+        <div class="section-shell download-inner">
+          <div class="download-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> UNTAMED · NXHVOID</p>
+            <h2 id="download-title">Bald beginnt<br /><em>dein Weg.</em></h2>
+            <p>Der NXHVOID Launcher ist noch nicht öffentlich verfügbar. Wir veröffentlichen den Download hier erst, wenn ein offizieller Installer bereitsteht.</p>
+            <a class="button button-disabled" id="download-button" href="#download" aria-disabled="true" tabindex="-1">Download noch nicht verfügbar</a>
+            <p class="download-status"><span class="status-dot" aria-hidden="true"></span><span id="download-status-text">Öffentlicher Download: noch nicht veröffentlicht</span></p>
+          </div>
+          <div class="download-details reveal">
+            <div class="detail-row"><span>Aktuelle Version</span><strong id="current-version">Noch nicht angekündigt</strong></div>
+            <div class="detail-row"><span>Plattform</span><strong>Windows · Details folgen</strong></div>
+            <div class="detail-row"><span>Systemanforderungen</span><strong>Werden vor Release ergänzt</strong></div>
+            <div class="detail-row"><span>Installation</span><strong>Anleitung folgt mit dem Download</strong></div>
+            <p class="detail-caption">Systemanforderungen, Version und Installationshinweise werden veröffentlicht, sobald sie bestätigt sind.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-shell" id="about" aria-labelledby="about-title">
+        <div class="about-label reveal"><p class="eyebrow"><span class="eyebrow-line"></span> Über das Studio</p></div>
+        <div class="about-copy reveal">
+          <h2 id="about-title">NXHVOID</h2>
+          <p class="about-lead">Unabhängige Spielwelten. Mit eigener Handschrift.</p>
+          <p>NXHVOID ist das Studio hinter UNTAMED. Unser Fokus liegt auf atmosphärischen Welten, in denen Erkundung und Entdeckung im Mittelpunkt stehen. UNTAMED ist unser erstes Spiel und befindet sich in Entwicklung.</p>
+          <div class="contact-line"><span>Kontakt</span><span>Offizielle Kontaktdaten werden hier veröffentlicht.</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="studio-wordmark footer-wordmark" href="#home"><span class="wordmark-mark" aria-hidden="true"></span><span>NXHVOID</span></a>
+      <p>UNTAMED · Ein Spiel in Entwicklung</p>
+      <a href="#home" class="back-to-top">Zurück nach oben ↑</a>
+    </footer>
+  </body>
 </html>
