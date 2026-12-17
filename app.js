@@ -66,6 +66,7 @@
   const downloadStatus = document.getElementById("download-status-text");
   const versionNode = document.getElementById("current-version");
   const version = typeof config.currentVersion === "string" ? config.currentVersion.trim() : "";
+  const downloadSize = typeof config.downloadSize === "string" ? config.downloadSize.trim() : "";
   if (version && versionNode) versionNode.textContent = version;
 
   function officialHttpUrl(value) {
@@ -81,14 +82,18 @@
   const downloadUrl = officialHttpUrl(config.downloadUrl);
   if (downloadButton && downloadUrl) {
     downloadButton.href = downloadUrl.href;
-    downloadButton.target = "_blank";
-    downloadButton.rel = "noopener noreferrer";
+    downloadButton.setAttribute("download", "");
+    downloadButton.removeAttribute("target");
+    downloadButton.removeAttribute("rel");
     downloadButton.removeAttribute("aria-disabled");
     downloadButton.removeAttribute("tabindex");
     downloadButton.classList.remove("button-disabled");
     downloadButton.classList.add("button-primary");
     downloadButton.textContent = "Download Launcher";
-    if (downloadStatus) downloadStatus.textContent = "Offizieller Download-Link konfiguriert";
+    if (downloadStatus) {
+      const details = [version ? `Version ${version}` : "", downloadSize].filter(Boolean).join(" · ");
+      downloadStatus.textContent = `Offizieller Download · Windows${details ? ` · ${details}` : ""}`;
+    }
   }
 
   const releasesUrl = officialHttpUrl(config.releasesUrl);
@@ -144,3 +149,4 @@
     }
   }
 })();
+

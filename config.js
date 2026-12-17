@@ -1,6 +1,8 @@
-/* Public website settings. Leave empty until an official destination exists. */
+/* Official launcher download metadata. */
 window.NXHVOID_CONFIG = {
-  downloadUrl: "",
-  currentVersion: "",
+  downloadUrl: "https://nxhvoid.github.io/downloads/NXHVOID-Launcher-v1.0.0.exe",
+  currentVersion: "1.0.0",
+  downloadSize: "539 KB",
   releasesUrl: ""
 };
+
